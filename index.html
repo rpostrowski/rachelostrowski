@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Rachel Ostrowski is currently working as a software engineer at Apple.">
+
+    <title>Rachel Ostrowski</title>
+
+    <!-- Stops browsers from requesting a favicon (and logging a 404). Replace with a real icon later. -->
+    <link rel="icon" href="data:,">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400&display=swap" rel="stylesheet">
+
+    <style>
+      :root {
+        --text-color: rgb(40, 40, 40);
+        --background-color: rgb(252, 252, 252);
+
+        /* Lets the browser style scrollbars and form controls for dark mode too */
+        color-scheme: light dark;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --text-color: rgb(225, 225, 225);
+          --background-color: rgb(18, 18, 22);
+        }
+      }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: var(--background-color);
+        color: var(--text-color);
+        display: grid;
+        place-items: center;      /* centers content horizontally and vertically */
+        min-height: 100vh;
+        min-height: 100dvh;       /* accounts for mobile browser toolbars where supported */
+        font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-weight: 400;
+      }
+
+      main {
+        /* Scales smoothly: never smaller than 1.75rem, never larger than 4.5rem */
+        font-size: clamp(1.75rem, 5vmax, 4.5rem);
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+        max-width: 24ch;          /* keeps lines from getting too long on wide screens */
+        padding: 1.5rem;
+        text-wrap: balance;       /* evens out line lengths */
+      }
+
+      main p {
+        margin: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <p>Rachel Ostrowski is currently working as a software engineer at Apple.</p>
+    </main>
+  </body>
+</html>
